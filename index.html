@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Poema con Audio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to bottom, #f8f8f8, #e0e0e0);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.3em;
+            line-height: 1.6;
+        }
+
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Audio de fondo -->
+    <audio autoplay loop>
+        <!-- Puedes cambiar el src por un archivo local como "audio.mp3" -->
+        <source src="Gracie Abrams - Close To You (Official Visual).mp3" type="audio/mpeg">
+        Tu navegador no soporta el audio HTML5.
+    </audio>
+
+    <!-- Contenido del poema -->
+    <div class="container">
+        <h1>Mi papá borró mi trabajo.</h1>
+        <p>
+            Borró mi padre, sin querer, el sudor,<br>
+            el trabajo hecho, mi empeño, mi labor.<br>
+            ahora, de nuevo, debo empezar,<br>
+            pero el esfuerzo nunca dejará de brillar.<br><br>
+
+            la perdida duele, el tiempo se escurre,<br>
+            pero en mis manos, el fuego no huye.<br>
+            volveré a crear, más fuerte que ayer<br>
+            pues mi empeño no se va a perder.
+        </p>
+    </div>
+</body>
+</html>
